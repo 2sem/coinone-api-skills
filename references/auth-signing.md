@@ -56,6 +56,20 @@
   - `nonce` as UUID v4
   - `timestamp` in milliseconds
 
+## Security policy
+
+### IP registration requirement
+
+- API calls only allowed from pre-registered IP addresses
+- Maximum 5 IP addresses can be registered per API key
+- Unregistered IP addresses will be blocked
+
+### API key validity
+
+- All API keys have 1-year expiration period
+- Expired keys cannot be renewed - must delete and create new ones
+- Check key status before integration
+
 ## Safety rules
 
 - Never print the secret key
