@@ -56,6 +56,11 @@
   - `nonce` as UUID v4
   - `timestamp` in milliseconds
 
+## Security requirements
+
+- **IP Registration**: API calls only allowed from pre-registered IP addresses (maximum 5 IPs per API key)
+- **API Key Expiration**: All API keys have 1-year validity period. Expired keys cannot be renewed and must be deleted and reissued
+
 ## Safety rules
 
 - Never print the secret key
